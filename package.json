@@ -1,0 +1,62 @@
+{
+  "name": "kendomanage",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@progress/kendo-react-animation": "^12.1.0",
+    "@progress/kendo-react-buttons": "^12.1.0",
+    "@progress/kendo-react-charts": "^12.1.0",
+    "@progress/kendo-react-common": "^12.1.0",
+    "@progress/kendo-react-data-tools": "^12.1.0",
+    "@progress/kendo-react-dateinputs": "^12.1.0",
+    "@progress/kendo-react-dialogs": "^12.1.0",
+    "@progress/kendo-react-dropdowns": "^12.1.0",
+    "@progress/kendo-react-form": "^12.1.0",
+    "@progress/kendo-react-grid": "^12.1.0",
+    "@progress/kendo-react-indicators": "^12.1.0",
+    "@progress/kendo-react-inputs": "^12.1.0",
+    "@progress/kendo-react-intl": "^12.1.0",
+    "@progress/kendo-react-layout": "^12.1.0",
+    "@progress/kendo-react-notification": "^12.1.0",
+    "@progress/kendo-react-popup": "^12.1.0",
+    "@progress/kendo-react-scheduler": "^12.1.0",
+    "@progress/kendo-react-progressbars": "^12.1.0",
+    "@progress/kendo-react-tooltip": "^12.1.0",
+    "@progress/kendo-react-treelist": "^12.1.0",
+    "@progress/kendo-react-upload": "^12.1.0",
+    "@progress/kendo-theme-default": "^12.0.1",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "vercel-build": "react-scripts build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
